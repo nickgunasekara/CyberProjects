@@ -1,0 +1,2 @@
+Nov 24 10:00:01 server sshd[1234]: Failed password for root from 192.168.1.5 port 22 ssh2
+Nov 24 10:01:05 server sshd[1235]: Accepted password for user from 192.168.1.6 port 22 ssh2
